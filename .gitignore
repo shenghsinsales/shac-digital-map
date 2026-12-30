@@ -1,5 +1,7 @@
 source.html
 build_encrypted.py
+render_shots.cjs
+shots/
 README.md
 publish.sh
 .DS_Store
